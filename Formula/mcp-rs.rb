@@ -12,8 +12,8 @@ class McpRs < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/n-takatsu/mcp-rs/releases/download/v0.30.0/mcp-rs-v0.30.0-aarch64-apple-darwin.tar.gz"
-      sha256 "13bd0fde76dd79e4298f5d9bc144211ac946e7a4d1e60a3342a0fa447cfcd360"
+      url "https://github.com/n-takatsu/mcp-rs/releases/download/v0.31.0/mcp-rs-v0.31.0-aarch64-apple-darwin.tar.gz"
+      sha256 "fe711c13d714a3f4a96da1eb69393ab915c7b24e0cbf80ad9fba41d8d967cab4"
     end
   end
 
@@ -22,8 +22,8 @@ class McpRs < Formula
     depends_on arch: :x86_64
 
     on_intel do
-      url "https://github.com/n-takatsu/mcp-rs/releases/download/v0.30.0/mcp-rs-v0.30.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2ba77310709522a5d825c13e8e3d1b269129b0300af124b5f9b5cbd49cf068dd"
+      url "https://github.com/n-takatsu/mcp-rs/releases/download/v0.31.0/mcp-rs-v0.31.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2a93e818c1211a7a827a91042cf46465b7b440f13791ba117ae6963bf8761542"
     end
   end
 
